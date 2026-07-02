@@ -1,5 +1,13 @@
 # Quantitative Risk Analysis Engine: FAIR Methodology
 
+**A quantitative risk modeling framework that translates technical vulnerabilities into auditable financial impact metrics — leveraging Factor Analysis of Information Risk (FAIR) methodology with Monte Carlo simulation to drive executive risk-based decision making.**
+
+![Domain](https://img.shields.io/badge/Domain-Quantitative%20Risk%20Analysis-0b3d5c)
+![FAIR](https://img.shields.io/badge/FAIR%20Framework-Institute%20Standard-1f6f78)
+![Simulation](https://img.shields.io/badge/Methodology-Monte%20Carlo%20Simulation-1f6f78)
+![Distribution](https://img.shields.io/badge/Distribution-Beta--PERT-amber?color=d4a017)
+![Status](https://img.shields.io/badge/Type-Quantitative%20Risk%20Engine-6c757d)
+
 **Translate Technical Vulnerabilities into Quantified Business Risk**
 
 A production-ready Python implementation of the **Factor Analysis of Information Risk (FAIR)** framework using Monte Carlo simulation to quantify ransomware risk exposure for critical logistics infrastructure.
