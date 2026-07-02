@@ -443,14 +443,14 @@ This framework can be extended to model:
 
 ## License & Attribution
 
-**Author:** Cybersecurity GRC Professional  
+**Author:** Stephen OMOWUMI (Cybersecurity GRC Professional)  
 **Framework:** FAIR Institute Standard  
 **License:** MIT (Open source, use commercially)
 
 **To cite this work:**
 ```
 Quantitative Risk Analysis Engine using FAIR Methodology
-[Your Name], Volvo Group Security Architecture
+[Stephen OMOWUMI], Volvo Group Security Architecture
 https://github.com/yourusername/fair-quantitative-risk-analysis
 ```
 
