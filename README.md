@@ -102,11 +102,11 @@ This captures **uncertainty** in a mathematically rigorous way.
 
 ---
 
-## Business Context: Volvo Group Fleet Logistics
+## Business Context: Innoson Group Fleet Logistics
 
 ### The Scenario
 
-**Asset:** Volvo Group Global Fleet Logistics System  
+**Asset:** Innoson Group Global Fleet Logistics System  
 **Threat:** Ransomware attack (e.g., via compromised VPN, zero-day vulnerability)  
 **Impact Areas:**
 - **Primary Loss** (Direct): Operational downtime, recovery costs, ransom negotiation
@@ -114,7 +114,7 @@ This captures **uncertainty** in a mathematically rigorous way.
 
 ### Why This Matters to Volvo Group
 
-Volvo's global logistics network depends on:
+Innoson's global logistics network depends on:
 - Real-time vehicle tracking and route optimization
 - Customer delivery commitments (SLAs)
 - Regulatory compliance (transport, emissions, labor)
